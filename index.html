@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign up for GitHub</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #f6f8fa;
+      min-height: 100vh;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .container {
+      background: #fff;
+      width: 100%;
+      max-width: 420px;
+      padding: 32px;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .oauth-btn {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #d0d7de;
+      background: #fff;
+      cursor: pointer;
+      margin-bottom: 8px;
+      font-size: 14px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .oauth-btn:hover {
+      background: #f3f4f6;
+    }
+
+    .icon {
+      width: 16px;
+      height: 16px;
+    }
+
+    .divider {
+      text-align: center;
+      margin: 16px 0;
+      color: #57606a;
+      font-size: 12px;
+    }
+
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #24292f;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid #d0d7de;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #0969da;
+      box-shadow: 0 0 0 3px rgba(9,105,218,0.15);
+    }
+
+    .hint {
+      font-size: 12px;
+      color: #57606a;
+      margin-top: -8px;
+      margin-bottom: 12px;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 16px;
+      font-size: 12px;
+      color: #24292f;
+    }
+
+    .checkbox-row input[type="checkbox"] {
+      width: 14px;
+      height: 14px;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 10px;
+      background: #24292f;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: #1f2328;
+    }
+
+    .footer-text {
+      font-size: 11px;
+      color: #57606a;
+      margin-top: 16px;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .footer-text a {
+      color: #0969da;
+      text-decoration: none;
+    }
+
+    .footer-text a:hover {
+      text-decoration: underline;
+    }
+
+    .top-right {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 13px;
+      color: #57606a;
+    }
+
+    .top-right a {
+      color: #0969da;
+      text-decoration: none;
+    }
+
+    .top-right a:hover {
+      text-decoration: underline;
+    }
+
+    .mascot-text {
+      position: absolute;
+      bottom: 20px;
+      left: 40px;
+      font-size: 12px;
+      color: #57606a;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        justify-content: center;
+      }
+
+      .mascot-text {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-right">
+    Already have an account? <a href="signin.html">Sign in →</a>
+  </div>
+
+  <div class="container">
+    <h1>Sign up for GitHub</h1>
+
+    <button class="oauth-btn">
+      <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google" class="icon">
+      Continue with Google
+    </button>
+
+    <button class="oauth-btn">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple" class="icon">
+      Continue with Apple
+    </button>
+
+    <div class="divider">or</div>
+
+    <form action="signin.html">
+      <label for="email">Email*</label>
+      <input type="email" id="email" placeholder="Email" required />
+
+      <label for="password">Password*</label>
+      <input type="password" id="password" placeholder="Password" required />
+      <div class="hint">
+        Password should be at least 15 characters OR at least 8 characters including a number and a lowercase letter.
+      </div>
+
+      <label for="username">Username*</label>
+      <input type="text" id="username" placeholder="Username" required />
+      <div class="hint">
+        Username may only contain alphanumeric characters or single hyphens, and cannot begin or end with a hyphen.
+      </div>
+
+      <label for="country">Your Country/Region*</label>
+      <select id="country" required>
+        <option value="">Select Country/Region</option>
+        <option>United States</option>
+        <option>United Kingdom</option>
+        <option>India</option>
+        <option>Canada</option>
+        <option>Australia</option>
+        <option>Cambodia</option>
+        <option>Indonesia</option>
+        <option>Malaysia</option>
+        <option>Veitnam</option>
+        <option>Brazil</option>
+      </select>
+      <div class="hint">
+        For compliance reasons, we’re required to collect country information to send you occasional updates and announcements.
+      </div>
+
+      <div class="checkbox-row">
+        <input type="checkbox" id="updates" />
+        <label for="updates">Receive occasional product updates and announcements.</label>
+      </div>
+
+      <button type="submit" class="btn-primary">Create account →</button>
+    </form>
+
+    <div class="footer-text">
+      By creating an account, you agree to the <a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service">Terms of Service</a>.
+      For more information about GitHub’s privacy practices, see the
+      <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
+      We’ll occasionally send you account-related emails.
+    </div>
+  </div>
+
+</body>
+</html>
