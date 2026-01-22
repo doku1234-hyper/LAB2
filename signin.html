@@ -1,10 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="stylesheet" href="style.css">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sign in to GitHub</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont,
+                "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ===== Logo ===== */
+.logo {
+    margin-top: 40px;
+    margin-bottom: 16px;
+}
+
+.logo img {
+    width: 48px;
+}
+
+/* ===== Title ===== */
+h1 {
+    font-size: 24px;
+    font-weight: 300;
+    margin-bottom: 24px;
+    color: #24292f;
+}
+
+/* ===== Login box ===== */
+.login-box {
+    width: 100%;
+    max-width: 308px;
+    padding: 20px;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    background: #f6f8fa;
+}
+
+/* ===== Labels ===== */
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #24292f;
+}
+
+/* ===== Inputs ===== */
+input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #d0d7de;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0969da;
+    box-shadow: 0 0 0 3px rgba(9,105,218,0.15);
+}
+
+/* ===== Password row ===== */
+.password-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.password-row a {
+    font-size: 12px;
+    color: #0969da;
+    text-decoration: none;
+}
+
+.password-row a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Button ===== */
+button {
+    width: 100%;
+    padding: 8px;
+    background: #1f883d;
+    color: white;
+    border: 1px solid rgba(27,31,36,0.15);
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1a7f37;
+}
+
+/* ===== Create account ===== */
+.create-account {
+    width: 100%;
+    max-width: 308px;
+    margin-top: 16px;
+    padding: 16px;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.create-account a {
+    color: #0969da;
+    text-decoration: none;
+}
+
+.create-account a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+    margin-top: auto;
+    padding: 40px 10px 20px;
+    font-size: 12px;
+    color: #57606a;
+}
+
+footer a {
+    color: #0969da;
+    text-decoration: none;
+    margin: 0 6px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+</style>
 </head>
 
 <body>
